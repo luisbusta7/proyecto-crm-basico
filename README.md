@@ -4,7 +4,7 @@ Sistema de gestión de clientes para uso comercial, desarrollado con Django como
 
 ## Demo online
 
-🔗 http://134.209.255.251/
+🔗 https://luisbusta7.pythonanywhere.com
 
 | Usuario | Contraseña | Rol |
 |---|---|---|
@@ -12,7 +12,7 @@ Sistema de gestión de clientes para uso comercial, desarrollado con Django como
 | comercial2 | DemoCRM2026 | Comercial: solo ve sus clientes |
 | responsable1 | DemoCRM2026 | Responsable: ve todos, reasigna y borra |
 
-Desplegado en un droplet de DigitalOcean (Ubuntu) con Nginx, Gunicorn y PostgreSQL.
+Desplegado en PythonAnywhere.
 
 ## Funcionalidades
 
